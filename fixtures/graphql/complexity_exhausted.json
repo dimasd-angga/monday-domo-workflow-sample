@@ -1,0 +1,9 @@
+{
+  "errors": [
+    {
+      "message": "Complexity budget exhausted",
+      "extensions": { "code": "COMPLEXITY_BUDGET_EXHAUSTED", "retry_in_seconds": 7, "complexity": 1050, "complexity_budget_left": 200, "complexity_budget_limit": 5000000, "status_code": 429 }
+    }
+  ],
+  "account_id": 12345678
+}

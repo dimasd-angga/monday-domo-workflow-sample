@@ -1,0 +1,41 @@
+{
+  "name": "monday-domo-workflow-sample",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Sample project: Engineering Change Request workflow on Monday.com, extended with webhooks and reported in Domo. All data is fake.",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "packageManager": "pnpm@10.33.2",
+  "scripts": {
+    "setup:boards": "tsx src/setup/boards.ts",
+    "setup:webhooks": "tsx src/setup/webhooks.ts",
+    "service": "tsx src/service/main.ts",
+    "extract": "tsx src/extract/main.ts",
+    "report": "tsx src/report/main.ts",
+    "demo": "tsx src/demo/main.ts",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint . && tsc --noEmit",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@duckdb/node-api": "2.0.1-r.1",
+    "@hono/node-server": "^2.1.12",
+    "dotenv": "^18.0.10",
+    "hono": "^5.0.3",
+    "jose": "^6.3.1",
+    "pino": "^10.4.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@types/node": "^26.6.12",
+    "eslint": "^10.17.0",
+    "pino-pretty": "^13.2.0",
+    "tsx": "^4.23.16",
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.76.0",
+    "vitest": "^5.1.2"
+  }
+}
