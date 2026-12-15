@@ -1,0 +1,6 @@
+node_modules
+config/boards.json
+out/
+state/*
+!state/.gitkeep
+config.bat

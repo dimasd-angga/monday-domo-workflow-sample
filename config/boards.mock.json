@@ -1,0 +1,33 @@
+{
+  "ecr": {
+    "boardId": "9000000001",
+    "groups": { "open": "topics", "closed": "group_closed" },
+    "columns": {
+      "status": "ecr_status",
+      "requester": "ecr_requester",
+      "priority": "ecr_priority",
+      "costImpact": "ecr_cost_impact",
+      "approver": "ecr_approver",
+      "approvalDue": "ecr_approval_due",
+      "submittedDate": "ecr_submitted_date",
+      "approvalDate": "ecr_approval_date",
+      "part": "ecr_part",
+      "tasks": "ecr_tasks",
+      "syncStatus": "ecr_sync_status"
+    }
+  },
+  "tasks": {
+    "boardId": "9000000002",
+    "columns": {
+      "status": "task_status",
+      "owner": "task_owner",
+      "timeline": "task_timeline",
+      "dependency": "task_dependency",
+      "ecr": "task_ecr"
+    }
+  },
+  "parts": {
+    "boardId": "9000000003",
+    "columns": { "partNo": "part_no", "revision": "part_revision", "openEcrs": "part_open_ecrs" }
+  }
+}

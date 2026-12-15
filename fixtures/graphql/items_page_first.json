@@ -1,0 +1,41 @@
+{
+  "data": {
+    "complexity": { "before": 5000000, "after": 4998950, "query": 1050 },
+    "boards": [
+      {
+        "items_page": {
+          "cursor": "MSw5MDAwMDAwMDAxLGl0ZW1zX3BhZ2UsMiw=",
+          "items": [
+            {
+              "id": "9100000001",
+              "name": "ECR-0001 [FAKE] Widen bracket slot tolerance",
+              "updated_at": "2026-12-14T09:12:44Z",
+              "group": { "id": "topics", "title": "Open" },
+              "board": { "id": "9000000001", "name": "Change Requests" },
+              "column_values": [
+                { "id": "ecr_status", "type": "status", "text": "Awaiting Approval", "value": "{\"index\":19,\"post_id\":null,\"changed_at\":\"2026-12-14T09:12:44.000Z\"}" },
+                { "id": "ecr_cost_impact", "type": "numbers", "text": "12500", "value": "\"12500\"" },
+                { "id": "ecr_approver", "type": "people", "text": "Dana Director (fake)", "value": "{\"personsAndTeams\":[{\"id\":1002,\"kind\":\"person\"}]}" },
+                { "id": "ecr_part", "type": "board_relation", "text": null, "value": "{\"linkedPulseIds\":[{\"linkedPulseId\":9300000001}]}", "linked_item_ids": ["9300000001"], "display_value": "[FAKE] Motor mount bracket" }
+              ]
+            },
+            {
+              "id": "9100000002",
+              "name": "ECR-0002 [FAKE] Add drain hole to housing",
+              "updated_at": "2026-12-13T16:40:02Z",
+              "group": { "id": "topics", "title": "Open" },
+              "board": { "id": "9000000001", "name": "Change Requests" },
+              "column_values": [
+                { "id": "ecr_status", "type": "status", "text": "Needs Info", "value": "{\"index\":9}" },
+                { "id": "ecr_cost_impact", "type": "numbers", "text": "", "value": null },
+                { "id": "ecr_approver", "type": "people", "text": "", "value": null },
+                { "id": "ecr_part", "type": "board_relation", "text": null, "value": null, "linked_item_ids": [], "display_value": "" }
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "account_id": 12345678
+}

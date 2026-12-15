@@ -1,0 +1,24 @@
+{
+  "data": {
+    "complexity": { "before": 4998950, "after": 4997940, "query": 1010 },
+    "next_items_page": {
+      "cursor": null,
+      "items": [
+        {
+          "id": "9100000003",
+          "name": "ECR-0003 [FAKE] Switch enclosure gasket material",
+          "updated_at": "2026-12-12T11:05:31Z",
+          "group": { "id": "group_closed", "title": "Closed" },
+          "board": { "id": "9000000001", "name": "Change Requests" },
+          "column_values": [
+            { "id": "ecr_status", "type": "status", "text": "Closed", "value": "{\"index\":1}" },
+            { "id": "ecr_cost_impact", "type": "numbers", "text": "3100", "value": "\"3100\"" },
+            { "id": "ecr_approver", "type": "people", "text": "Alex Manager (fake)", "value": "{\"personsAndTeams\":[{\"id\":1001,\"kind\":\"person\"}]}" },
+            { "id": "ecr_part", "type": "board_relation", "text": null, "value": "{\"linkedPulseIds\":[{\"linkedPulseId\":9300000003}]}", "linked_item_ids": ["9300000003"], "display_value": "[FAKE] Control board enclosure" }
+          ]
+        }
+      ]
+    }
+  },
+  "account_id": 12345678
+}
